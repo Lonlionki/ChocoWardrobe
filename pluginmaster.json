@@ -3,12 +3,12 @@
     "Author": "ChocoWardrobe / 黒巧",
     "Name": "ChocoWardrobe · 黑巧衣橱",
     "InternalName": "ChocoWardrobe",
-    "AssemblyVersion": "0.1.0.0",
+    "AssemblyVersion": "0.2.0.0",
     "DalamudApiLevel": 15,
     "MinimumDalamudVersion": "15.0.5.0",
     "ApplicableVersion": "any",
-    "Punchline": "只读分析幻化柜与背包，辅助断舍离。",
-    "Description": "打开幻化柜后使用 /chocowardrobe。识别收藏柜候选、同模型装备、套装散件、背包整理机会，保护染色、幻化投影台引用及手动收藏。不会操作游戏物品。国服指定版本本地测试版。",
+    "Punchline": "幻化柜、背包清理待办与雇员分类助手。",
+    "Description": "使用 /chocowardrobe。识别收藏柜候选、同模型装备、套装散件、背包堆叠；逐件清理待办、雇员快照、分类及跨雇员堆叠/搬运建议。只读，不自动操作游戏物品。国服指定版本测试版。",
     "Tags": [
       "glamour",
       "inventory",
@@ -20,13 +20,14 @@
     "LoadPriority": 0,
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/Lonlionki/ChocoWardrobe",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Lonlionki/ChocoWardrobe/main/ChocoWardrobe-0.1.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Lonlionki/ChocoWardrobe/main/ChocoWardrobe-0.1.0.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Lonlionki/ChocoWardrobe/main/ChocoWardrobe-0.1.0.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Lonlionki/ChocoWardrobe/main/ChocoWardrobe-0.2.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Lonlionki/ChocoWardrobe/main/ChocoWardrobe-0.2.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Lonlionki/ChocoWardrobe/main/ChocoWardrobe-0.2.0.zip",
     "TestingAssemblyVersion": null,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798646400,
-    "DownloadCount": 0
+    "LastUpdate": 1798696746,
+    "DownloadCount": 0,
+    "Changelog": "v0.2.0：逐件清理待办、完成/跳过/保护标记、雇员库存快照、分配用途、分类搜索、跨雇员堆叠与搬运建议。"
   }
 ]
